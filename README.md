@@ -14,7 +14,7 @@ business, and keep markets free, fair, and competitive.
 - `CONTRIBUTING.md` — how to propose changes; no anonymous edits
 - `CODEOWNERS` — ownership for `/docs` and `/thesis`
 
-## Pillars (8)
+## Pillars (9)
 
 1. Wage–Productivity Partnership  
 2. Anti-Monopoly Revival  
@@ -23,7 +23,8 @@ business, and keep markets free, fair, and competitive.
 5. Reduced Workweek Transition  
 6. Skilled Trades & Reshoring Revival  
 7. Small Business First  
-8. Civic Service & National Resilience
+8. Civic Service & National Resilience  
+9. Universal Flat Tax
 
 ## License and usage
 

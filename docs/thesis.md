@@ -29,6 +29,7 @@ This is not socialism, nor is it libertarianism. It is a balanced, innovation-dr
    - Skilled Trades & Reshoring Revival  
    - Small Business First  
    - Civic Service & National Resilience  
+   - Universal Flat Tax  
 6. Implementation Strategy (Phases 1–4)  
 7. Expected Outcomes  
 8. Why This Model Is Politically Salable  
@@ -142,7 +143,7 @@ These principles are the foundation of the model.
 
 ### Overview
 
-The policy framework for American Capitalism 2.0 is organized into eight mutually reinforcing pillars:
+The policy framework for American Capitalism 2.0 is organized into nine mutually reinforcing pillars:
 
 1. Wage–Productivity Partnership  
 2. Anti-Monopoly Revival  
@@ -151,7 +152,8 @@ The policy framework for American Capitalism 2.0 is organized into eight mutuall
 5. Reduced Workweek Transition  
 6. Skilled Trades & Reshoring Revival  
 7. Small Business First  
-8. Civic Service & National Resilience
+8. Civic Service & National Resilience  
+9. Universal Flat Tax
 
 Each pillar is described below.
 
@@ -331,6 +333,33 @@ Shared service that strengthens readiness and social cohesion.
 - fills critical care gaps without displacing existing staff  
 - builds pipelines into trades, healthcare, and public safety  
 - increases social cohesion across class and region
+
+---
+
+### 5.9 Pillar 9: Universal Flat Tax
+
+A simple, fair, and transparent tax system with no loopholes.
+
+**Goal:** Ensure everyone contributes equally to the prosperity of the nation, regardless of income source or level.
+
+**Mechanisms:**
+
+- establish a flat 10% tax rate across all income levels  
+- apply the same 10% rate to all forms of income including wages, salaries, capital gains, dividends, and investment income  
+- eliminate all tax loopholes, deductions, and special treatment that create unfairness  
+- no exemptions for any income bracket — universal application from the first dollar earned  
+- simple, transparent calculation that any citizen can understand and verify  
+- drastically reduce compliance costs and administrative overhead for both taxpayers and government
+
+**Impact:**
+
+- creates genuine fairness: billionaires and middle-class workers face the same effective rate  
+- eliminates the complex web of loopholes that only benefit those who can afford sophisticated tax planning  
+- reduces incentives for tax avoidance and evasion  
+- simplifies tax filing and reduces the burden on families and small businesses  
+- increases transparency and public trust in the tax system  
+- ensures capital gains are taxed the same as wages, ending preferential treatment for investment income  
+- generates stable, predictable revenue while treating all citizens and all income sources equally
 
 ---
 
